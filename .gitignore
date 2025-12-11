@@ -1,0 +1,8 @@
+__pycache__/
+adicional/
+*.tempo.txt
+*.tempo
+**.dll
+*.json
+*.png
+*.txt
